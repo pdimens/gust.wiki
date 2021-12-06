@@ -11,7 +11,7 @@ So what does `gust` actually do? Well, a few things, so let's walk through them.
     - all alleles in reference sample must be reference allele (else it's genotyping error)
 6. SNPs are thinned to retain _x_ SNPs every _y_ basepairs (reduce data size and redundancy)
 7. VCF is converted into FASTA for multiple-sequence alignment ("MSA")
-8. MUSCLE V5 performs diversified max-likelihood MSA to get the best possible alignment under multiple scenarios
+8. MAFFT performs MSA to get the best possible alignment under multiple scenarios
 9. Run RaxML on best MSA once (bootstrapped)
 10. Refine and optimize mutation model and rerun RaxML
 11. Basic plot of tree topology
