@@ -35,3 +35,14 @@ Controls the parallelization of freebayes. Often used, rarely cited!
 ### [bcftools](http://www.htslib.org/)
 Variant Call Format file compression and filtering
 - Danecek P, Bonfield JK, Liddle J, Marshall J, Ohan V, Pollard MO, Whitwham A, Keane T, McCarthy SA, Davies RM, Li H, Twelve years of SAMtools and BCFtools, GigaScience (2021) 10(2) giab008 [33590861]
+
+### [MAFFT](https://mafft.cbrc.jp/alignment/software/)
+Performs the multiple-sequence alignment of the SNPs
+- Kazutaka Katoh, Daron M. Standley, MAFFT Multiple Sequence Alignment Software Version 7: Improvements in Performance and Usability, Molecular Biology and Evolution, Volume 30, Issue 4, April 2013, Pages 772–780, https://doi.org/10.1093/molbev/mst010 
+
+### [RaxML-NG](https://github.com/amkozlov/raxml-ng)
+Builds and bootstraps the phylogenetic trees
+- Alexey M Kozlov, Diego Darriba, Tomáš Flouri, Benoit Morel, Alexandros Stamatakis, RAxML-NG: a fast, scalable and user-friendly tool for maximum likelihood phylogenetic inference, Bioinformatics, Volume 35, Issue 21, 1 November 2019, Pages 4453–4455, https://doi.org/10.1093/bioinformatics/btz305
+
+### [gotree](https://github.com/evolbioinfo/gotree)
+Final tree plotting
